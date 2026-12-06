@@ -1,0 +1,6 @@
+#Parts of a function in Python include the function name, parameters (if any), the function body, and the return statement (if applicable). The function name is used to call the function, parameters allow passing values into the function, the body contains the code that performs the desired operations, and the return statement specifies what value (if any) should be returned to the caller.
+#Function Name: The name of the function is used to identify and call the function. It should be descriptive and follow naming conventions.
+def greet(name):
+    #Parameters: Parameters are variables that are passed into the function to provide input values. In this case, 'name' is a parameter.
+    print("Hello, " + name + "!")  #Function Body: The code inside the function that performs the desired operations. In this case, it prints a greeting message.
+    return "Greeting sent."  #Return Statement: Specifies what value (if any) should be returned to the caller. In this case, it returns a string indicating that the greeting was sent.
